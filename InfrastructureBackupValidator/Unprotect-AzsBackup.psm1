@@ -88,13 +88,13 @@ function Unprotect-AzsBackupWrappedKey {
     [string] $UnwrappedKey = [System.Text.Encoding]::UTF8.GetString($bytesDecrypted)
     $bytesCompactKey = [System.Convert]::FromBase64String($UnwrappedKey)
     
-    $macKeyLength = $($bytesCompactKey.Length - $encKeyLength)
-    $encKey = New-Object byte[] $encKeyLength
-    $macKey = New-Object byte[] $($bytesCompactKey.Length - $encKeyLength)
-    Write-Verbose "[$($MyInvocation.MyCommand)] EncKey length: $($encKey.Length * 8) bits, MacKey length: $($macKey.Length * 8) bits"
-    if ($macKey.Length -ne $macKeyLength) {
-        Write-Warning "[$($MyInvocation.MyCommand)] Mackey should be 256 bits long"
+    if ($bytesCompactKey.Length -ne ($encKeyLength + $macKeyLength)) {
+        throw "Invalid unwrapped key length: expected 64 bytes."
     }
+
+    $encKey = New-Object byte[] $encKeyLength
+    $macKey = New-Object byte[] $macKeyLength
+    Write-Verbose "[$($MyInvocation.MyCommand)] EncKey length: $($encKey.Length * 8) bits, MacKey length: $($macKey.Length * 8) bits"
     
     [System.Buffer]::BlockCopy($bytesCompactKey, 0, $encKey, 0, $encKeyLength)
     [System.Buffer]::BlockCopy($bytesCompactKey, $encKeyLength, $macKey, 0, $macKeyLength)
@@ -262,7 +262,7 @@ function Unprotect-AzsBackup {
 
     Write-Verbose "[$($MyInvocation.MyCommand)] Cert info: $cert"
 
-    $snapshotMetadata = $BackupSnapshotZip.Replace(".zip", ".xml")
+    $snapshotMetadata = [System.IO.Path]::ChangeExtension($BackupSnapshotZip, ".xml")
     if (!(Test-Path $BackupSnapshotZip) -or !(Test-Path $snapshotMetadata))
     {
         throw "Can not find valid backup"

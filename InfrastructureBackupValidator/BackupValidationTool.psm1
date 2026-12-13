@@ -448,7 +448,8 @@ function Validate-AzsBackup
             }
             else
             {
-                $srpQuotas = Get-Content $srpQuotaJsonFile | Out-String | ConvertFrom-Json
+                $srpQuotas = Get-Content -LiteralPath $srpQuotaJsonFile -Raw -ErrorAction Stop |
+                    ConvertFrom-Json -ErrorAction Stop
                 Write-Verbose $Strings.MsgStorageQuota -Verbose
                 Write-Host $($srpQuotas | Out-String)
             }
