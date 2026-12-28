@@ -75,7 +75,7 @@ function Initialize-GraphEnvironment
     if ($AdfsFqdn)
     {
         $Environment = 'ADFS'
-        Write-Warning "Parameters for ADFS have been specified; please note that only a subset of Graph APIs are available to be used in conjuction with ADFS."
+        Write-Warning "Parameters for ADFS have been specified; please note that only a subset of Graph APIs are available to be used in conjunction with ADFS."
     }
 
     $CustomCloudProps = ''

@@ -174,7 +174,7 @@ Login-AzureRmAccount -Subscription '<Your Azure Subscription>' -Environment '<Th
 
 ### Initiate remote management enable 
 Then you must run the below command from RemoteManagement.psm1. You need to pass LinkedSubscription name - this is the name of resource created on your Azure subscription with which you can view replicated resources.
-- Note: Provide linked subcription name as name of resource you like to link your "Default Provider Subscription" on Azure. Example:"<AzureStackName>-DefaultProvider"
+- Note: Provide linked subscription name as name of resource you like to link your "Default Provider Subscription" on Azure. Example:"<AzureStackName>-DefaultProvider"
 ```powershell
 $name = "RedmondStack-DefaultProvider"
 Enable-AzsCloudConnection -LinkedSubscriptionName $name -PrivilegedEndpoint "<Computer Name>-ERCS01" -ResourceGroupName "<Name-Of-ResourceGroup>"

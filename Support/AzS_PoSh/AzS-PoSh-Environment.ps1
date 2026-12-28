@@ -1,6 +1,6 @@
 ﻿<#
 .SYNOPSIS
-	Script to setup AzureStack PowerShell Enviroment
+	Script to setup AzureStack PowerShell Environment
 .DESCRIPTION
 	The script will insure Azure Stack PowerShell modules are running at the proper version. Build AzureStack endpoint environment variables from supplied JSON file. Download and extract AzureStack-Tools-master Toolkit. Builds a function called AzSLoadTools that imports modules in proper order. 
 

@@ -15,7 +15,7 @@ To install supported version of azure powershell, please follow the instructions
 
 Obtain the tools by cloning the git repository. Switch to az branch for Az powershell, master is compatible with AzureRM powershell
 
-Or download the tools with the instructions from the documentaion page https://docs.microsoft.com/en-us/azure-stack/operator/azure-stack-powershell-download
+Or download the tools with the instructions from the documentation page https://docs.microsoft.com/en-us/azure-stack/operator/azure-stack-powershell-download
 
 
 Instructions below are relative to the root of the repo.

@@ -1,12 +1,12 @@
 # Dell required endpoints for Azure Local deployments
 
-This page provides a comprehensive overview of the necessary endpoints for deploying Azure Local using Dell solutions. These URLs are maintained by the OEM hardware vendor. Please contact with your OEM provider if these URLs need to be updated.
+This page provides a comprehensive overview of the necessary endpoints for deploying Azure Local using Dell solutions. These URLs are maintained by the OEM hardware vendor. Please contact your OEM provider if these URLs need to be updated.
 
 Each hardware vendor provided [Solution Builder Extension (SBE)](https://learn.microsoft.com/en-us/azure/azure-local/update/solution-builder-extension) will require some minimal endpoints to allow for discovery and download of [SBE](https://learn.microsoft.com/en-us/azure/azure-local/update/solution-builder-extension) updates for your solution.
 
-Refer to the table in the following document to determine if your solution supports an SBE as well is to review SBE release notes or and other documentation: https://learn.microsoft.com/en-us/azure/azure-local/update/solution-builder-extension?view=azloc-24113#identify-a-solution-builder-extension-update-for-your-hardware
+Refer to the table in the following document to determine if your solution supports an SBE as well as to review SBE release notes and other documentation: https://learn.microsoft.com/en-us/azure/azure-local/update/solution-builder-extension?view=azloc-24113#identify-a-solution-builder-extension-update-for-your-hardware
 
-In addition to [SBE](https://learn.microsoft.com/en-us/azure/azure-local/update/solution-builder-extension) endpoints, some OEM hardware vendors will require additional endpoints for there specific use cases as noted below.
+In addition to [SBE](https://learn.microsoft.com/en-us/azure/azure-local/update/solution-builder-extension) endpoints, some OEM hardware vendors will require additional endpoints for their specific use cases as noted below.
 
 **Last updated on March 19, 2025**
 

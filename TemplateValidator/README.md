@@ -33,7 +33,7 @@ Passed - Validation passed. The template has all the Capabilities to deploy on t
 NotSupported - The template Capabilities is currently not supported on the validated cloud
 Exception - Exception in processing and validating the template
 Recommend - The template has all the Capabilities to deploy on the validated Cloud but has recommendations for best practices
-Warning - Changes are required either in Template or the validated cloud to deploy succesfully
+Warning - Changes are required either in Template or the validated cloud to deploy successfully
 
 ## TroubleShooting
 

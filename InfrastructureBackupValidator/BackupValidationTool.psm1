@@ -526,7 +526,7 @@ function Validate-AzsBackup
                     {
                         if (!$resellerSubcriptions.ContainsKey($value))
                         {
-                            throw ($Strings.ErrorDatabaseMissingItem -f "offers", "reseller subcription", "Id", $value)
+                            throw ($Strings.ErrorDatabaseMissingItem -f "offers", "reseller subscription", "Id", $value)
                         }
 
                         $offer[$column] = $resellerSubcriptions[$value]
@@ -597,7 +597,7 @@ function Validate-AzsBackup
                     {
                         if (!$resellerSubcriptions.ContainsKey($value))
                         {
-                            throw ($Strings.ErrorDatabaseMissingItem -f "subscriptions", "reseller subcription", "Id", $value)
+                            throw ($Strings.ErrorDatabaseMissingItem -f "subscriptions", "reseller subscription", "Id", $value)
                         }
                         
                         $subscription[$column] = $resellerSubcriptions[$value]
@@ -736,7 +736,7 @@ function Validate-AzsBackup
                     {
                         if (!$resellerSubcriptions.ContainsKey($value))
                         {
-                            throw ($Strings.ErrorDatabaseMissingItem -f "plans", "reseller subcription", "Id", $value)
+                            throw ($Strings.ErrorDatabaseMissingItem -f "plans", "reseller subscription", "Id", $value)
                         }
                         
                         $plan[$column] = $resellerSubcriptions[$value]

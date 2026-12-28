@@ -75,7 +75,7 @@ $MetadataURL= "https://$VIP/FederationMetadata/2007-06/FederationMetadata.xml"
 Write-Host "Validate AD FS Metadata URL"
 $Validator2=Invoke-WebRequest $MetadataURL
 If ($Validator2.StatusCode -ne 200){
-Write-Host "Metadata URL could not be retrived Error "$Validator2.StatusCode""
+Write-Host "Metadata URL could not be retrieved Error "$Validator2.StatusCode""
 Exit}
 else{
 Write-Host "Status "$Validator2.StatusCode""

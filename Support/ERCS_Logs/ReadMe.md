@@ -12,8 +12,8 @@
 -  Prompt user for AzureStackStampInformation.json
 -  Prompt user for install prefix and check connection to privileged endpoint virtual machine(s)
 -  Install and/or load AD powershell module and check for computernames that match ERCS
--  Install and/or load DNS powershell module and check for A records in all zones that that match ERCS
--  Prompt user for tenant portal and based of the IP address of the portal find the likely IP(s) of privileged endpoint virtual machine(s)
+-  Install and/or load DNS powershell module and check for A records in all zones that match ERCS
+-  Prompt user for tenant portal and based on the IP address of the portal find the likely IP(s) of privileged endpoint virtual machine(s)
 -  Prompt user for manual entry of IP address of a privileged endpoint virtual machine
 
 ## FromDate ##
