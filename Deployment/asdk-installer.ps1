@@ -1,7 +1,7 @@
 ﻿<#
 .SYNOPSIS
 Short description
-This installer UI simplifies the preperation and deployment of the Azure Stack Development Kit
+This installer UI simplifies the preparation and deployment of the Azure Stack Development Kit
 
 .DESCRIPTION
 The Azure Stack Development Kit installer UI provides a UI with the following features
@@ -52,7 +52,7 @@ $Text_SafeOS.NetInterface_Title = "Select Network Interface for the Azure Stack 
 $Text_SafeOS.NetInterface_Warning = "Select the network interface that will be configured for the host of the Azure Stack Development Kit. Ensure you have network connectivity to the selected network adapter before proceeding."
 $Text_SafeOS.NetConfig_Title = "Azure Stack host IP configuration"
 $Text_SafeOS.Job_Title = "Preparing the environment"
-$Text_SafeOS.Summary_Content = "The cloudbuilder vhdx is prepared succesfully. Please reboot. The server will boot from the CloudBuilder VHD and you can start the installation after signing in as the administrator."
+$Text_SafeOS.Summary_Content = "The cloudbuilder vhdx is prepared successfully. Please reboot. The server will boot from the CloudBuilder VHD and you can start the installation after signing in as the administrator."
 $Text_SafeOS.Mode_TopRightLink = "https://docs.microsoft.com/en-us/azure/azure-stack/azure-stack-run-powershell-script"
 $Text_SafeOS.OS_Version = "The SafeOS must be running Windows Server 2016 or Windows 10 to use the ASDK Installer. Consider upgrading the SafeOS or use PowerShell to install the ASDK https://docs.microsoft.com/en-us/azure/azure-stack/asdk/asdk-deploy-powershell"
 
@@ -61,7 +61,7 @@ $Text_Install.Mode_Title = "Installation"
 $Text_Install.Mode_LeftTitle = "Install"
 $Text_Install.Mode_LeftContent = "Install the Microsoft Azure Stack Development Kit"
 $Text_Install.Mode_BottomRightTitle = "Recover"
-$Text_Install.Mode_BottomRightContent = "Install the Micrsoft Azure Stack Deployment Kit in cloud recovery mode."
+$Text_Install.Mode_BottomRightContent = "Install the Microsoft Azure Stack Development Kit in cloud recovery mode."
 $Text_Install.Mode_TopRightTitle = "Reboot"
 $Text_Install.Mode_TopRightContent = "Select the Operating System to override the default boot order for this reboot."
 $Text_Install.Reboot_Title = "Reboot"
@@ -78,12 +78,12 @@ $Text_Install.Job_Title = "Verifying network interface card properties"
 $Text_Rerun = @{}
 $Text_Rerun.Mode_Title = "Rerun Installation"
 $Text_Rerun.Mode_LeftTitle = "Rerun Installation"
-$Text_Rerun.Mode_LeftContent = "Rerun the current Microsoft Azure Stack Developement Kit deployment from where it failed"
+$Text_Rerun.Mode_LeftContent = "Rerun the current Microsoft Azure Stack Development Kit deployment from where it failed"
 $Text_Rerun.Mode_Title_Logs = "Gather Logs"
 $Text_Rerun.Mode_LeftTitle_Logs = "Gather Logs"
 $Text_Rerun.Mode_LeftContent_Logs = "Gather the Azure Stack deployment log files"
 $Text_Rerun.Summary_Title = "Rerun"
-$Text_Rerun.Summary_Content = "Click Rerun to resume the current Microsoft Azure Stack Developement Kit deployment from where it failed"
+$Text_Rerun.Summary_Content = "Click Rerun to resume the current Microsoft Azure Stack Development Kit deployment from where it failed"
 $Text_Rerun.Summary_Title_Logs = "Gather Logs"
 $Text_Rerun.Summary_Content_Logs = "Gather the Azure Stack log files and save to c:\AzureStackLogs"
 
@@ -1485,7 +1485,7 @@ $S_PrepareVHDX = {
     #Error
     if (($Prepare_HardDisk_SizeReq - $Prepare_Vhdx_Size) -ge $Prepare_HardDisk_SizeRemaining)
         {
-        $Prepare_details = "Cloudbuilder.vhdx is placed on $Prepare_HardDisk_DriveLetter. When you boot from CloudBuilder.vhdx the virtual hard disk will be expanded to its full size of $Prepare_HardDisk_SizeReq GB. $Prepare_HardDisk_DriveLetter does not contain enough free space. You need $Prepare_HardDisk_ActualReq GB of free disk space for a succesfull boot from CloudBuilder.vhdx, but $Prepare_HardDisk_DriveLetter only has $Prepare_HardDisk_SizeRemaining GB remaining. Ensure Cloudbuilder.vhdx is placed on a local disk that contains enough free space and rerun this script."
+        $Prepare_details = "Cloudbuilder.vhdx is placed on $Prepare_HardDisk_DriveLetter. When you boot from CloudBuilder.vhdx the virtual hard disk will be expanded to its full size of $Prepare_HardDisk_SizeReq GB. $Prepare_HardDisk_DriveLetter does not contain enough free space. You need $Prepare_HardDisk_ActualReq GB of free disk space for a successful boot from CloudBuilder.vhdx, but $Prepare_HardDisk_DriveLetter only has $Prepare_HardDisk_SizeRemaining GB remaining. Ensure Cloudbuilder.vhdx is placed on a local disk that contains enough free space and rerun this script."
         $syncHash.Control_Job_Tbl_Details.Dispatcher.Invoke([action]{$syncHash.Control_Job_Tbl_Details.Inlines.Add("Error: Insufficient disk space")},"Normal")
         $syncHash.Control_Job_Tbl_Details.Dispatcher.Invoke([action]{$syncHash.Control_Job_Tbl_Details.Inlines.Add((New-Object System.Windows.Documents.LineBreak))},"Normal")
         $syncHash.Control_Job_Tbl_Details.Dispatcher.Invoke([action]{$syncHash.Control_Job_Tbl_Details.Inlines.Add($Prepare_details)},"Normal")

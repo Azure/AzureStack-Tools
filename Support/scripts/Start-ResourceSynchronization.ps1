@@ -7,11 +7,11 @@
     Created to be run on the HLH, DVM, ASDK HOST or Jumpbox from an administrative powershell session.
     Start-ResourceSynchronization.ps1 must be run after the user has logged in as the Service Admin to the Default Provider Subscription within their Azure Stack subscription.
 
-    Applies to: Azure Stack Integraded System and ASDK
+    Applies to: Azure Stack Integrated System and ASDK
     Relevant build(s): 1802
 	
     It can be run without any parameters - if done so, it will initiate the resource synchronization on the Default Provider Subscription as well as any available User Subscriptions.
-    NOTE: A warning will be thrown (-WarningAction Inquire) if more than 10 subscriptions exist, as there could be a performance impact during the execution of the resource synchronization agianst all the user subscriptions at once.
+    NOTE: A warning will be thrown (-WarningAction Inquire) if more than 10 subscriptions exist, as there could be a performance impact during the execution of the resource synchronization against all the user subscriptions at once.
           Alternatively, the script can be run one subscription at a time, leveraging the optional SubscriptionId parameter.
 	
 .PARAMETER SubscriptionId

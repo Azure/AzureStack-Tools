@@ -44,7 +44,7 @@ $backupID = "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxx"
 $DecryptionCertPath = "C:\temp\ExportedBackupCert.pfx" 
 # Name of the SQL Sever Instance. If using default Instance Name “localhost\SQLEXPRESS” then this parameter can be skipped.
 $SQLServerInstanceName = "Computer1"
-# this is the password asssigned to the certificate used for backups after exporting it as .pfx with the public keys. It is not the thumbrpint of the certificate.
+# this is the password assigned to the certificate used for backups after exporting it as .pfx with the public keys. It is not the thumbprint of the certificate.
 $Encrypted = Get-Credential
 # This is the credential with permission to access the SQL server. if using Windows Authentication, this parameter can be skipped.
 $SQLCredential = Get-Credential
